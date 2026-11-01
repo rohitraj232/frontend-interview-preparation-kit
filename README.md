@@ -21,7 +21,7 @@ The goal is to build strong fundamentals, improve problem-solving skills, and be
 - `12-interview-experiences/` — technical and behavioral interview notes.
 - `13-revision/` — progress and revision tracking.
 
-> React machine-coding implementations belong in the separate `react-machine-coding` repository. This repository keeps concepts, problem-solving notes, and interview preparation in one place.
+> Frontend Machine Coding implementations belong in the separate `frontend-machine-coding` repository. This repository keeps concepts, problem-solving notes, and interview preparation in one place.
 
 ## Suggested workflow
 
