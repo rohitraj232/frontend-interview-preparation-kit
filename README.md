@@ -123,27 +123,6 @@ For every coding problem:
 6. Identify possible optimizations.
 7. Explain the solution as if answering an interviewer.
 
-<!-- ## 🧩 React Machine Coding
-
-This repository focuses on interview preparation, concepts, algorithms, and revision.
-Practical React machine-coding projects are maintained separately in my **React Machine Coding** repository.
-
-Planned challenges include:
-
-- Todo List
-- Autocomplete / Typeahead
-- Data Table with Sorting and Filtering
-- Infinite Scroll
-- Pagination
-- Nested Comments
-- File Explorer
-- Drag-and-Drop Kanban Board
-- Multi-Step Form
-- Shopping Cart
-
-Repository: [react-machine-coding](https://github.com/YOUR_USERNAME/react-machine-coding)
-
-Replace the placeholder username and repository link once your second repository is available. -->
 
 ## 📚 Learning Resources
 
